@@ -68,6 +68,14 @@ Response {
 
 ### Client messages
 ```
+/joined
+
+Body {
+  userId: number;
+}
+```
+
+```
 /ready
 
 Body {
@@ -85,6 +93,14 @@ Body {
 ```
 
 ### Server messages
+```
+/joined
+
+Body {
+  userId: number;
+}
+```
+
 ```
 /finish
 
