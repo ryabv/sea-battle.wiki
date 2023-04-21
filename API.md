@@ -26,6 +26,19 @@ Response {
 }
 ```
 
+```
+POST /battle 
+// creating new battle
+
+Body {
+  userId: number;
+}
+
+Response {
+  id: number;
+}
+```
+
 ### Ship
 ```
 POST /ship
